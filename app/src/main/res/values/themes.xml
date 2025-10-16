@@ -1,0 +1,10 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <!-- Base application theme. -->
+    <style name="Theme.Predator" parent="Theme.MaterialComponents.DayNight.NoActionBar">
+        <item name="colorPrimary">#111111</item> <!-- Negro -->
+        <item name="colorPrimaryDark">#000000</item>
+        <item name="colorSecondary">#FF0000</item> <!-- Rojo deportivo -->
+        <item name="android:statusBarColor">#000000</item>
+        <item name="android:navigationBarColor">#000000</item>
+    </style>
+</resources>

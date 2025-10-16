@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "923366775297",
+    "project_id": "dishop-app",
+    "storage_bucket": "dishop-app.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:923366775297:android:dd97bd65af86a25652fe00",
+        "android_client_info": {
+          "package_name": "com.example.testcrud"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDDCr44AP-yXMk4cEyRcLv8C88yXu_sHZI"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
